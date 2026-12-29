@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ILCVirtualCampus</string>
+
+    <string name="welcome_message">Welcome to ILC Campus!</string>
+
+    <string name="explore_button">Explore Campus</string>
+
+    <string name="explore_message">Let\'s explore ILC!</string>
+
+    <string name="college_name">International Leadership College</string>
+
+    <string name="ilc_logo_description">ILC official logo</string>
+
+</resources>
